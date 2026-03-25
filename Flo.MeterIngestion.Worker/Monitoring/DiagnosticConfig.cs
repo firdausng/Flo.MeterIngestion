@@ -1,7 +1,7 @@
 ﻿using System.Diagnostics;
 using System.Diagnostics.Metrics;
 
-namespace Flo.MeterIngestion.Monitoring;
+namespace Flo.MeterIngestion.Worker.Monitoring;
 
 public static class DiagnosticsConfig
 {

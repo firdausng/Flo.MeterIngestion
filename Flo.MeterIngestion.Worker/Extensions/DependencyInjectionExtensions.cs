@@ -1,10 +1,9 @@
-﻿using Flo.MeterIngestion.Monitoring;
-using OpenTelemetry.Logs;
+﻿using Flo.MeterIngestion.Worker.Monitoring;
 using OpenTelemetry.Metrics;
 using OpenTelemetry.Resources;
 using OpenTelemetry.Trace;
 
-namespace Flo.MeterIngestion.Extensions;
+namespace Flo.MeterIngestion.Worker.Extensions;
 
 public static class DependencyInjectionExtensions
 {
@@ -13,13 +12,9 @@ public static class DependencyInjectionExtensions
         services.AddHostedService<MeterIngestionWorker>();
         return services;
     }
-    
+
     public static IServiceCollection AddAppOpenTelemetry(this IServiceCollection services, IConfiguration configuration, ILoggingBuilder builderLogging)
     {
-        builderLogging.AddOpenTelemetry(opt =>
-        {
-            opt.AddOtlpExporter();
-        });
         services.AddOpenTelemetry()
             .ConfigureResource(builder =>
             {
@@ -45,6 +40,7 @@ public static class DependencyInjectionExtensions
                     .AddAspNetCoreInstrumentation()
                     .AddRuntimeInstrumentation()
                     .AddMeter(DiagnosticsConfig.Meter.Name)
+                    .AddMeter("MeterIngestion")
                     .AddHttpClientInstrumentation()
                     .AddMeter("Microsoft.AspNetCore.Hosting","Microsoft.AspNetCore.Server.Kestrel", "System.Net.Http", "events.publisher")
                     .AddView("http.server.request.duration",

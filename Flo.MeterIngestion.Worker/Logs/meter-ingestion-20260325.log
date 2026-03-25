@@ -1,0 +1,30 @@
+2026-03-25 16:00:32.246 +08:00 [INF] Processing NEM12 file: Data/sample.nem12
+2026-03-25 16:00:32.291 +08:00 [INF] Now listening on: http://localhost:5177
+2026-03-25 16:00:32.293 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-25 16:00:32.293 +08:00 [INF] SQL generation complete. Total rows: 384
+2026-03-25 16:00:32.294 +08:00 [INF] Hosting environment: Development
+2026-03-25 16:00:32.297 +08:00 [INF] Finished processing NEM12 file: Data/sample.nem12
+2026-03-25 16:00:32.297 +08:00 [INF] Content root path: D:\RiderProjects\Flo.MeterIngestion\Flo.MeterIngestion.Worker
+2026-03-25 16:00:32.298 +08:00 [INF] Application is shutting down...
+2026-03-25 16:03:01.097 +08:00 [INF] Processing NEM12 file: Data/sample.nem12
+2026-03-25 16:03:01.124 +08:00 [INF] Now listening on: http://localhost:5177
+2026-03-25 16:03:01.130 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-25 16:03:01.131 +08:00 [INF] Hosting environment: Development
+2026-03-25 16:03:01.132 +08:00 [INF] Content root path: D:\RiderProjects\Flo.MeterIngestion\Flo.MeterIngestion.Worker
+2026-03-25 16:03:01.139 +08:00 [INF] SQL generation complete. Total rows: 384, output: Output/meter_readings.sql
+2026-03-25 16:03:01.143 +08:00 [INF] Finished processing NEM12 file: Data/sample.nem12
+2026-03-25 16:03:01.144 +08:00 [INF] Application is shutting down...
+2026-03-25 16:28:16.176 +08:00 [INF] Processing 1 NEM12 file(s) from Data/sample.nem12
+2026-03-25 16:28:16.200 +08:00 [INF] Now listening on: http://localhost:5177
+2026-03-25 16:28:16.205 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-03-25 16:28:16.206 +08:00 [INF] Hosting environment: Development
+2026-03-25 16:28:16.207 +08:00 [INF] Content root path: D:\RiderProjects\Flo.MeterIngestion\Flo.MeterIngestion.Worker
+2026-03-25 16:28:16.209 +08:00 [INF] Processing NEM12 file: Data/sample.nem12
+2026-03-25 16:28:16.220 +08:00 [INF] SQL generation complete. Total rows: 384, output: Output\meter_readings_20260325_162816.sql
+2026-03-25 16:28:16.221 +08:00 [INF] Finished processing NEM12 file: Data/sample.nem12
+2026-03-25 16:28:16.226 +08:00 [ERR] Failed to process file: Data/sample.nem12
+System.InvalidOperationException: 'Flo.MeterIngestion.Infrastructure.Persistence.SqlMeterReadingWriter' type only implements IAsyncDisposable. Use DisposeAsync to dispose the container.
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.Dispose()
+   at Flo.MeterIngestion.Worker.MeterIngestionWorker.ExecuteAsync(CancellationToken stoppingToken) in D:\RiderProjects\Flo.MeterIngestion\Flo.MeterIngestion.Worker\MeterIngestionWorker.cs:line 34
+   at Flo.MeterIngestion.Worker.MeterIngestionWorker.ExecuteAsync(CancellationToken stoppingToken)
+2026-03-25 16:28:16.242 +08:00 [INF] Application is shutting down...
