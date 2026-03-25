@@ -1,6 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Flo.MeterIngestion", " Flo.MeterIngestion\Flo.MeterIngestion.csproj", "{4B13F7F3-2EC7-4604-90C8-39A8BE88EDEA}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Flo.MeterIngestion.Worker", "Flo.MeterIngestion.Worker\Flo.MeterIngestion.Worker.csproj", "{4B13F7F3-2EC7-4604-90C8-39A8BE88EDEA}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

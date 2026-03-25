@@ -1,6 +1,6 @@
 @Flo.MeterIngestion_HostAddress = http://localhost:5177
 
-GET {{Flo.MeterIngestion_HostAddress}}/weatherforecast/
+GET {{Flo.MeterIngestion_HostAddress}}/healthz/
 Accept: application/json
 
 ###
