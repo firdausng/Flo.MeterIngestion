@@ -48,7 +48,9 @@ I follow the command/handler pattern but just wire it through DI directly.
 
 First thing i would do is wire up the Dapper adapter as the default path and do integration test with real database using Testcontainers. Right now the test only verify the SQL string output is correct but doesnt actually validate against real DB engine.
 
-Better error handling - right now it fail on first bad row, i do not have much context if that acceptable or this need to eb improved. I would imagine that I can also collect all the error with line number and report at the end. But this is a business decision that need to consulted
+Magic string and magic number - right now, the app have quite a few magic string such as in Nem12StreamReader class. This can be better represented but due to my lack of knowledge of the domain, i defer this once i get the clarification by the business.
+
+Better error handling - right now it fail on first bad row, i do not have much context if that acceptable or this need to be improved. I would imagine that I can also collect all the error with line number and report at the end. But this is a business decision that need to consulted
 
 I also thinking to add more resilience to the app by introducing Polly for retry on transient DB failure and circuit breaker if DB is down. Also some kind of checkpointing so if it fail halfway through a big source it can resume from where it stop.
 
